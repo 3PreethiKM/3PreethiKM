@@ -1,4 +1,4 @@
-👋 Hi, I'm Preethi Kumar
+👋 Hi, I'm Preethi K M
 
  Software Engineer | Technical Trainer | Full Stack Enthusiast
 
